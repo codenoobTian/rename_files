@@ -1,2 +1,6 @@
 # rename_files
 文件批量重命名
+config.xlsx：配置文件，其中原文件名为待修改文件名，新文件名为修改的目标文件名
+source_files：原始文件的存放文件夹
+renamed_files：完成修改文件名之后文件保存的文件夹
+backup_original：原始文件备份文件夹
